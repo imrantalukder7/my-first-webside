@@ -1,0 +1,11 @@
+{
+    "editor.fontSize": 10,
+    "screencastMode.fontSize": 20,
+    "markdown.preview.fontSize": 8,
+    "terminal.integrated.fontSize": 8,
+    "scm.inputFontSize": 8,
+    "debug.console.fontSize": 8,
+    "chat.fontSize": 8,
+    "chat.editor.fontSize": 8,
+    "editor.minimap.sectionHeaderFontSize": 5
+}
